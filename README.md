@@ -11,6 +11,8 @@ InsureSight is an Insurance Analytics project developed using SQL, Excel, and Po
 - Support data-driven business decisions
 
 ## Tools & Technologies
+- VS code
+- Jupyter Notebook
 - SQL (MySQL)
 - Power BI
 - Microsoft Excel
@@ -39,15 +41,7 @@ InsureSight is an Insurance Analytics project developed using SQL, Excel, and Po
 - Meeting & Invoice Monitoring
 
 ## Project Structure
-
-├── PowerBI/
-│   ├── branch_dashboard.pbix
-│   ├── branch_dashboard.png
-│   ├── policy_dashboard.pbix
-│   ├── policy_dashboard.png
-│   ├── DAX formulae.pdf
-│   ├── KPI validation 1.pdf
-│   └── KPI validation 2.pdf
+```
 ├── Data/
 │   ├── processed/
 │   └── raw/
@@ -59,6 +53,14 @@ InsureSight is an Insurance Analytics project developed using SQL, Excel, and Po
 │   ├── meeting.ipynb
 │   ├── opportunity.ipynb
 │   └── policy_data.ipynb
+├── PowerBI/
+│   ├── branch_dashboard.pbix
+│   ├── branch_dashboard.png
+│   ├── policy_dashboard.pbix
+│   ├── policy_dashboard.png
+│   ├── DAX formulae.pdf
+│   ├── KPI validation 1.pdf
+│   └── KPI validation 2.pdf
 ├── SQL/
 │   ├── data_model.sql
 │   ├── format_date_cols.sql
@@ -66,6 +68,7 @@ InsureSight is an Insurance Analytics project developed using SQL, Excel, and Po
 │   └── KPIs_2.sql
 ├── Project Report.pdf
 └── README.md
+```
 
 ## Business Impact
 The solution helps stakeholders monitor policy performance, claims processing, payment behavior, sales opportunities, and executive productivity through centralized reporting and interactive dashboards.
